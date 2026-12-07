@@ -75,7 +75,7 @@ Vagrant.configure("2") do |config|
     # Instalar servidor web
     
     mercurio.vm.provision "shell", name: "apache2",
-                          inline: "apt-get install -y apache2 curl ufw openssl ssl-cert"
+                          inline: "apt-get install -y apache2 curl ufw openssl ssl-cert apachetop"
 
     # Ficheros del servidor apolo
     

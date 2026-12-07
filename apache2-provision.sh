@@ -28,6 +28,12 @@ chmod 640 /etc/apache2/.htpasswd-apolo
 a2enmod ssl
 
 #
+# Habilitar el modulo de monitorizacion
+#
+
+a2enmod status
+
+#
 # Generar el certificado y la clave privada
 #
 
