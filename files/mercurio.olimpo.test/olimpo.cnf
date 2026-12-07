@@ -1,0 +1,21 @@
+[req]
+distinguished_name = dn
+x509_extensions = v3_req
+prompt = no
+utf8 = yes
+
+[dn]
+C = ES
+ST = Andalucía
+L = Granada
+O = Olimpo SA
+OU = OlimpoDev
+CN = *.olimpo.test
+emailAddress = webmaster@olimpo.test
+
+[v3_req]
+subjectAltName = @alt_names
+
+[alt_names]
+DNS.1 = *.olimpo.test
+DNS.2 = olimpo.test
